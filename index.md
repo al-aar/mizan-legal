@@ -16,7 +16,6 @@ Mizan ("the app", on iPhone and Android) shows prayer and jamaat times published
 - **No ads, no tracking, no selling of data.** Mizan contains no advertising or analytics tools.
 - **Your location is used only to find your nearest mosques, prayer times and the Qibla.** We do not keep a record of where you are.
 - **Your settings are saved on your phone,** not on our servers.
-- **A daily limit protects the service.** To apply it we count requests using scrambled codes that change every day. We can't tell who you are from them.
 
 ## What the app uses and why
 
@@ -39,39 +38,30 @@ If you search for a place, the text you type is sent to postcodes.io (UK postcod
 
 Your chosen mosque, location, notification choices and display preferences are saved on your phone, along with recent prayer times for the app and its widgets. We do not receive a copy of these settings. They are deleted if you delete the app. If you back up your phone with Apple or Google, your own backup may include them.
 
-### 4. Daily limits
-
-To keep Mizan free and stop misuse, we limit how many mosques and searches can be requested each day. To count them:
-
-- **A random number.** From version 1.2.0, the app makes up a random number when you first use it and saves it on your phone. It is sent with requests to our server. It contains nothing about you or your phone, and is not used for advertising or tracking.
-- **Your internet (IP) address,** which every online service receives when you connect to it.
-
-Our server turns both into scrambled codes before saving them. For that day only, we keep the codes with a count of searches and the mosques requested. The scrambling changes every day, so one day's codes can't be matched with another's. Each day's counts are deleted when the service is first used the next day.
-
-### 5. Notifications
+### 4. Notifications
 
 Prayer reminders are scheduled on your phone. We do not run a notification server and do not collect a notification token.
 
-### 6. Emailing us
+### 5. Emailing us
 
 If you tap "Report a mistake", "Send us their timetable", "Suggest a mosque" or "Send feedback", your phone's own email app opens with a message to mizantheapp@gmail.com. Nothing is sent unless you press send. If you email us, we receive your email address and message. We use them only to reply, to correct mosque times and to improve the app, and we delete them when they are no longer needed.
 
-### 7. Links to other apps and websites
+### 6. Links to other apps and websites
 
 If you tap a mosque's website or "Take me there", Mizan opens that website or your chosen map app and gives the map app the mosque's location, not yours. Those services have their own privacy policies.
 
-### 8. Technical logs
+### 7. Technical logs
 
 Like most online services, our hosting provider keeps short-lived technical logs (for example, IP address and time of request) for security and to fix problems. These are deleted automatically after a short period. We do not use them to identify you.
 
-### 9. App stores and beta testing
+### 8. App stores and beta testing
 
 If you test Mizan through Apple's TestFlight, Apple may share crash reports, basic usage information and any feedback you send with the developer, as described in Apple's TestFlight terms. If you install Mizan from Google Play (including test versions), Google may share crash reports and basic usage statistics with the developer, as described in Google Play's terms. We do not add any extra tracking.
 
 ## Legal basis (UK GDPR)
 
 - **Location:** your consent, given through your phone's permission prompt. You can withdraw it at any time in Settings.
-- **Daily limits, technical logs and emails you send us:** our legitimate interest in keeping the service secure, free and fairly shared, providing accurate prayer times, and replying to you.
+- **Technical logs and emails you send us:** our legitimate interest in keeping the service secure, providing accurate prayer times, and replying to you.
 
 ## Who we share information with
 
@@ -83,7 +73,7 @@ Mizan is suitable for all ages and does not knowingly collect personal informati
 
 ## Your rights
 
-Under UK data protection law you can ask to see, correct or delete any personal information we hold about you, or object to how we use it. Email [mizantheapp@gmail.com](mailto:mizantheapp@gmail.com). We can't link the daily-limit codes to a person, so we can't look those up for you. If you are unhappy with our response, you can complain to the Information Commissioner's Office ([ico.org.uk](https://ico.org.uk)).
+Under UK data protection law you can ask to see, correct or delete any personal information we hold about you, or object to how we use it. Email [mizantheapp@gmail.com](mailto:mizantheapp@gmail.com). If you are unhappy with our response, you can complain to the Information Commissioner's Office ([ico.org.uk](https://ico.org.uk)).
 
 ## Changes
 
